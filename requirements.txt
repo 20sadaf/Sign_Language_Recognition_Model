@@ -1,0 +1,9 @@
+tensorflow
+mediapipe
+opencv-python
+streamlit
+numpy
+scikit-learn
+pandas
+pickle5
+
